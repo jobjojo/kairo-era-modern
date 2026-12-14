@@ -1,0 +1,54 @@
+namespace System.Reflection;
+
+internal struct MonoMethodInfo
+{
+	private Type parent;
+
+	private Type ret;
+
+	internal MethodAttributes attrs;
+
+	internal MethodImplAttributes iattrs;
+
+	private CallingConventions callconv;
+
+	private static void get_method_info(IntPtr handle, out MonoMethodInfo info)
+	{
+		info = default;
+	}
+
+	internal static MonoMethodInfo GetMethodInfo(IntPtr handle)
+	{
+		return default;
+	}
+
+	internal static Type GetDeclaringType(IntPtr handle)
+	{
+		return null;
+	}
+
+	internal static Type GetReturnType(IntPtr handle)
+	{
+		return null;
+	}
+
+	internal static MethodAttributes GetAttributes(IntPtr handle)
+	{
+		return MethodAttributes.PrivateScope;
+	}
+
+	internal static CallingConventions GetCallingConvention(IntPtr handle)
+	{
+		return (CallingConventions)0;
+	}
+
+	private static ParameterInfo[] get_parameter_info(IntPtr handle, MemberInfo member)
+	{
+		return null;
+	}
+
+	internal static ParameterInfo[] GetParametersInfo(IntPtr handle, MemberInfo member)
+	{
+		return null;
+	}
+}

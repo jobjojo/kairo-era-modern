@@ -1,0 +1,39 @@
+using System.Collections.Generic;
+using System.Reflection;
+
+namespace UnityEngine.Events;
+
+internal class InvokableCallList
+{
+	private readonly List<BaseInvokableCall> m_PersistentCalls;
+
+	private readonly List<BaseInvokableCall> m_RuntimeCalls;
+
+	private readonly List<BaseInvokableCall> m_ExecutingCalls;
+
+	private bool m_NeedsUpdate;
+
+	public void AddPersistentInvokableCall(BaseInvokableCall call)
+	{
+	}
+
+	public void AddListener(BaseInvokableCall call)
+	{
+	}
+
+	public void RemoveListener(object targetObj, MethodInfo method)
+	{
+	}
+
+	public void Clear()
+	{
+	}
+
+	public void ClearPersistent()
+	{
+	}
+
+	public void Invoke(object[] parameters)
+	{
+	}
+}
